@@ -43,6 +43,58 @@ export const defaultClinicConfig: ClinicConfig = {
     'Sistema de monitoramento por câmeras nas áreas comuns',
     'Visitas familiares flexíveis e boletim diário de acompanhamento',
   ],
+  // Fotos em /public/images (Unsplash License — ver public/images/CREDITOS.md).
+  // Para personalizar por cliente, substitua os arquivos mantendo os nomes ou altere os caminhos.
+  landing: {
+    heroImage: {
+      src: '/images/hero-cuidado.jpg',
+      alt: 'Cuidadora segurando as mãos de uma residente sorridente na sala de convivência',
+    },
+    highlights: [
+      { value: '24h', label: 'Enfermagem presente em todos os turnos' },
+      { value: '100%', label: 'Ambientes adaptados e sem degraus' },
+      { value: 'Diário', label: 'Boletim de acompanhamento para a família' },
+      { value: 'RDC 502', label: 'Conformidade com as normas da ANVISA' },
+    ],
+    gallery: [
+      {
+        src: '/images/oficina-atividades.jpg',
+        alt: 'Residentes participando de oficina de tricô com uma cuidadora',
+        title: 'Oficinas e atividades',
+        description: 'Tricô, artes e jogos que estimulam a coordenação e a convivência.',
+      },
+      {
+        src: '/images/terapia-ocupacional.jpg',
+        alt: 'Terapeuta orientando residentes em atividade de pintura',
+        title: 'Terapia ocupacional',
+        description: 'Estímulo cognitivo diário com acompanhamento profissional.',
+      },
+      {
+        src: '/images/convivencia.jpg',
+        alt: 'Residentes de mãos dadas em momento de dança e descontração',
+        title: 'Convivência e alegria',
+        description: 'Música, celebrações e vínculos que fazem do residencial um lar.',
+      },
+    ],
+    visitSteps: [
+      {
+        title: 'Agende pelo WhatsApp',
+        description: 'Escolha o melhor dia e horário. Respondemos rapidamente, inclusive aos fins de semana.',
+      },
+      {
+        title: 'Conheça o espaço',
+        description: 'Visite suítes, jardim e áreas de convivência acompanhado da nossa equipe.',
+      },
+      {
+        title: 'Avaliação de acolhimento',
+        description: 'Nossa enfermagem avalia as necessidades do seu familiar e monta um plano individual.',
+      },
+    ],
+    ctaImage: {
+      src: '/images/cta-maos.jpg',
+      alt: '',
+    },
+  },
 };
 
 export const RECORD_OPTIONS = {

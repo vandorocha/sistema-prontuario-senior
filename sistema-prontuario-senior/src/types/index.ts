@@ -30,6 +30,35 @@ export interface ClinicDifferential {
   icon: string;
 }
 
+export interface LandingImage {
+  src: string;
+  alt: string;
+}
+
+export interface LandingHighlight {
+  value: string;
+  label: string;
+}
+
+export interface LandingGalleryItem extends LandingImage {
+  title: string;
+  description: string;
+}
+
+export interface LandingVisitStep {
+  title: string;
+  description: string;
+}
+
+/** Conteúdo visual da landing page — personalizável por cliente. */
+export interface LandingContent {
+  heroImage: LandingImage;
+  highlights: LandingHighlight[];
+  gallery: LandingGalleryItem[];
+  visitSteps: LandingVisitStep[];
+  ctaImage: LandingImage;
+}
+
 export interface ClinicConfig {
   clinicName: string;
   tagline: string;
@@ -46,6 +75,7 @@ export interface ClinicConfig {
   logoUrl?: string;
   differentials: ClinicDifferential[];
   infrastructure: string[];
+  landing: LandingContent;
 }
 
 export interface StaffProfile {
