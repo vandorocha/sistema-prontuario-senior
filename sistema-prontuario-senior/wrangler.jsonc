@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Deve ser igual ao nome do Worker criado no painel da Cloudflare.
+  "name": "prontuario-ilpi",
+  "compatibility_date": "2026-12-01",
+  // Site estático (Vite build) servido pelo Workers Static Assets.
+  "assets": {
+    "directory": "./dist",
+    // Rotas do React Router (/login, /dashboard/...) caem no index.html.
+    "not_found_handling": "single-page-application"
+  }
+}
